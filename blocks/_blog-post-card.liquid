@@ -8,7 +8,7 @@
 
 {% if block_settings.background_color != blank %}
   {% style %}
-    blog-posts-list[section-id="{{ section.id }}"] .blog-post-item {
+    blog-posts-list[section-id="{{ section.id }}"] .test .blog-post-item {
       --color-background: {{ block_settings.background_color }};
     }
   {% endstyle %}
